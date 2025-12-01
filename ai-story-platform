@@ -1,0 +1,20 @@
+{
+  "name": "ai-story-platform-final",
+  "version": "1.0.0",
+  "description": "Final version of the advanced story platform.",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.8",
+    "@supabase/supabase-js": "^2.8.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
